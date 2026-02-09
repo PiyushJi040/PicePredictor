@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PicePredictor/static/css/main.87dd5761.css",
+    "main.js": "/PicePredictor/static/js/main.e01f6916.js",
+    "index.html": "/PicePredictor/index.html",
+    "main.87dd5761.css.map": "/PicePredictor/static/css/main.87dd5761.css.map",
+    "main.e01f6916.js.map": "/PicePredictor/static/js/main.e01f6916.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87dd5761.css",
+    "static/js/main.e01f6916.js"
+  ]
+}
