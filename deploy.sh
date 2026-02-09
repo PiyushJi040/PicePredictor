@@ -1,0 +1,27 @@
+#!/bin/bash
+
+# GitHub Deployment Guide for PricePredictor
+
+echo "=== GitHub Deployment Steps ==="
+echo ""
+echo "1. Initialize Git Repository:"
+echo "   git init"
+echo "   git add ."
+echo "   git commit -m \"Initial commit: PricePredictor app\""
+echo ""
+echo "2. Create GitHub Repository:"
+echo "   - Go to https://github.com/new"
+echo "   - Name: pricepredictor"
+echo "   - Keep it public"
+echo "   - Don't initialize with README"
+echo ""
+echo "3. Connect and Push:"
+echo "   git remote add origin https://github.com/YOUR_USERNAME/pricepredictor.git"
+echo "   git branch -M main"
+echo "   git push -u origin main"
+echo ""
+echo "4. Deploy to GitHub Pages:"
+echo "   npm install --save-dev gh-pages"
+echo "   npm run deploy"
+echo ""
+echo "Your app will be live at: https://YOUR_USERNAME.github.io/pricepredictor"
